@@ -1,1 +1,494 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JASMIN DIOR — аптека · Кунград</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--s:#93A682;--s2:#758965;--s3:#556748;--bg:#f6f8f4;--ink:#243020;--line:#dfe6d9}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{font:16px/1.5 Jost,system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--s3);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.sm{font-weight:300;letter-spacing:.2em;font-size:15px}
+.hr{display:flex;gap:10px;align-items:center}
+.lang{display:flex;border:1px solid var(--s);border-radius:99px;overflow:hidden}
+.lang button{padding:4px 12px;font-size:14px;color:var(--s3)}
+.lang button.on{background:var(--s3);color:#fff}
+.bm{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:var(--s3)}
+.bm:hover{background:#e9eee5}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+main{max-width:980px;margin:auto;padding:0 20px}
+.hero{padding:38px 0 26px}
+.logo{font-weight:200;font-size:clamp(2.3rem,9.5vw,5.6rem);letter-spacing:.16em;line-height:1.05;color:var(--s3);animation:in 1s both}
+.u{position:relative}
+.u::after{content:"";position:absolute;left:0;right:.16em;bottom:-.1em;height:2px;background:var(--s);transform-origin:left;animation:ul .9s .5s both}
+.tag{font-weight:300;letter-spacing:.55em;font-size:clamp(.8rem,2.6vw,1.1rem);color:var(--s2);margin-top:12px;animation:in 1s .2s both}
+.info{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:26px}
+.info div{border-left:2px solid var(--s);padding-left:12px;max-width:420px}
+.info small{display:block;color:var(--s2);font-size:13px}
+h2{font-weight:400;font-size:1.15rem;margin:22px 0 10px;color:var(--s3)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.dept{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:left;display:flex;flex-direction:column;gap:10px;color:var(--ink);transition:border-color .2s}
+.dept:hover{border-color:var(--s)}
+.dept svg{width:30px;height:30px;color:var(--s2)}
+.pr{background:#fff;border-left:3px solid var(--s2);border-radius:4px 12px 12px 4px;padding:12px 16px;margin-bottom:10px}
+.pr b{font-weight:500}
+footer{max-width:980px;margin:30px auto 90px;padding:16px 20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--s3)}
+footer a{color:var(--s3)}
+.btn{background:var(--s3);color:#fff;padding:10px 18px;border-radius:99px}
+.btn:hover{background:var(--s2)}
+.g{color:var(--s3);padding:6px 10px;border:1px solid var(--s);border-radius:99px;font-size:14px}
+.fab{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--s3);color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(36,48,32,.3);z-index:20}
+.fab svg{width:26px;height:26px}
+.bd{position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;border-radius:10px;background:#b3402f;color:#fff;font-size:12px;display:grid;place-items:center;padding:0 5px}
+.ov{position:fixed;inset:0;background:rgba(36,48,32,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:30}
+.md{background:#fff;border-radius:18px;padding:24px;width:100%;max-width:440px;max-height:90vh;overflow:auto;position:relative;animation:pop .25s both}
+.md h3{font-weight:400;font-size:1.4rem;color:var(--s3);margin-bottom:6px;padding-right:28px}
+.md ul{margin:12px 0 18px 20px}
+.md li::marker{color:var(--s)}
+.md small{color:var(--s2);display:block;margin-bottom:14px}
+.x{position:absolute;right:10px;top:8px;font-size:26px;color:var(--s2);width:34px;height:34px}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:#fff;z-index:40;box-shadow:-10px 0 30px rgba(36,48,32,.2);display:flex;flex-direction:column;animation:sl .3s both}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{padding:6px 12px;border-radius:99px;color:var(--s3)}
+.tabs button.on{background:var(--s3);color:#fff}
+.db{padding:16px;overflow:auto;flex:1}
+.db label{display:block;font-size:14px;color:var(--s2);margin:10px 0 3px}
+input,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fcfdfb}
+textarea{resize:vertical;min-height:54px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.ok{color:var(--s2);margin-top:8px;font-size:14px}
+.err{color:#b3402f;margin-top:8px;font-size:14px}
+.cw{position:fixed;right:16px;bottom:88px;width:min(370px,calc(100% - 32px));height:min(520px,72vh);background:#fff;border-radius:18px;box-shadow:0 12px 40px rgba(36,48,32,.28);z-index:25;display:flex;flex-direction:column;overflow:hidden;animation:pop .25s both}
+.ch{background:var(--s3);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+.ch .x{position:static;color:#fff;font-size:24px}
+.ms{flex:1;overflow:auto;padding:10px 12px;background:var(--bg)}
+.b{max-width:82%;padding:8px 12px;border-radius:14px;margin:4px 0;width:fit-content;word-wrap:break-word;overflow-wrap:anywhere;background:#fff;border:1px solid var(--line)}
+.b.me{margin-left:auto;background:var(--s3);color:#fff;border-color:var(--s3)}
+.b i{display:block;font-size:11px;opacity:.7;font-style:normal}
+.sb{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+.sb input{flex:1}
+.dl{display:block;width:100%;text-align:left;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+.dl small{display:block;color:var(--s2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mt{color:var(--s2);text-align:center;padding:14px;font-size:14px}
+.rv{opacity:0}
+.rv.on{opacity:1;animation:rvin .7s var(--d,0s) both}
+@keyframes rvin{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.dept,.why div{box-shadow:0 4px 14px rgba(36,48,32,.06)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.why div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.why b{font-weight:500;color:var(--s3);display:block;margin-bottom:4px}
+.lks{display:flex;flex-wrap:wrap;gap:10px}
+.lks a{background:#fff;border:1px solid var(--s);color:var(--s3);padding:10px 18px;border-radius:99px;text-decoration:none;transition:background .2s,color .2s}
+.lks a:hover{background:var(--s3);color:#fff}
+body{font-family:Montserrat,Jost,system-ui,Arial,sans-serif;font-size:15px;padding-bottom:96px}
+.logo,.sm,.bb{font-family:Jost,sans-serif}
+header{background:rgba(246,248,244,.92);padding:12px 18px}
+.bn{display:flex;align-items:center;gap:10px}
+.bb{width:38px;height:38px;border-radius:12px;background:var(--s2);color:#fff;display:grid;place-items:center;font-weight:500;letter-spacing:.08em}
+.sm{font-weight:500;font-size:15px;line-height:1.2}
+.bs{font-size:10px;letter-spacing:.16em;color:var(--s2)}
+.lang{background:#eef2ea;border:1px solid var(--line);padding:3px}
+.lang button{border-radius:99px;font-size:12px;font-weight:600;padding:4px 10px}
+.bm{border:1px solid var(--line);background:#fff;border-radius:12px;color:var(--ink)}
+.hc{background:linear-gradient(135deg,var(--s2),var(--s3));color:#fff;border-radius:26px;padding:32px 22px;text-align:center;margin-top:20px;box-shadow:0 12px 32px rgba(45,58,39,.12);position:relative;overflow:hidden;animation:in .5s both}
+.hc::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.08);top:-80px;right:-70px;pointer-events:none}
+.hp{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:99px;font-size:12px;font-weight:500;margin-bottom:16px}
+.dl2{width:8px;height:8px;border-radius:50%;background:#eaffd0;box-shadow:0 0 8px #fff;animation:pl 2s infinite}
+.hc .logo{color:#fff;margin-right:-.16em}
+.hc .u::after{background:#fff}
+.hc .tag{color:#fff;opacity:.92;font-size:12px;letter-spacing:.36em}
+.ha{margin:18px auto 0;max-width:640px;font-size:14px}
+.hl{margin-top:20px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.hl a{background:#fff;color:var(--s3);padding:10px 16px;border-radius:14px;font-size:13px;font-weight:600;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.hl a:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.14)}
+.hl a.o{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.sh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 12px}
+.sh h2{margin:0;font-size:16px;font-weight:700;color:var(--ink)}
+.sh span{font-size:12px;color:var(--muted)}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dept{border-radius:20px;padding:18px 16px;gap:8px;justify-content:space-between}
+.dept:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(45,58,39,.1)}
+.di{width:42px;height:42px;border-radius:13px;background:#eef2ea;color:var(--s3);display:grid;place-items:center}
+.dept .di svg{width:22px;height:22px;color:var(--s3)}
+.dept b{font-size:14px;font-weight:700}
+.dd{font-size:12px;color:var(--muted);line-height:1.4}
+.do{font-size:12px;font-weight:600;color:var(--s3)}
+.pr{background:#fffdf7;border:1.5px solid #e2d5a8;border-left:5px solid var(--s2);border-radius:20px;padding:16px 18px}
+.pr b{display:block;font-weight:700}
+.pt{display:inline-block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--s3);background:#eef2ea;padding:3px 9px;border-radius:99px;margin-bottom:6px}
+.fab{background:linear-gradient(135deg,var(--s2),var(--s3))}
+.bd{border:2px solid #fff}
+.ov{backdrop-filter:blur(4px);background:rgba(20,28,18,.52)}
+.md,.cw{border-radius:22px}
+@keyframes pl{50%{opacity:.45}}
+[id=cw],[id=spg]{height:100dvh}
+.pg{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;animation:in .25s both}
+.pgh{display:flex;align-items:center;gap:12px;padding:12px 18px;background:#fff;border-bottom:1px solid var(--line)}
+.pgh b{flex:1;font-weight:600;font-size:1.05rem;color:var(--s3)}
+.sx{font-size:12px;color:var(--s2);max-width:42%}
+.pgb{flex:1;display:flex;flex-direction:column;max-width:900px;width:100%;margin:0 auto;padding:14px 18px;min-height:0}
+.phs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;align-items:center}
+.phs button{padding:8px 16px;border-radius:99px;border:1px solid var(--s);color:var(--s3);background:#fff}
+.phs button.on{background:var(--s3);color:#fff;border-color:var(--s3)}
+.phs small{color:var(--s2);width:100%}
+.ms.big{flex:1;border-radius:16px;border:1px solid var(--line);padding:16px;min-height:0;background:#fff}
+.sb.big{padding:12px 0 0;border:0;align-items:flex-end}
+.sb.big textarea{flex:1;min-height:84px;font-size:16px}
+.b{white-space:pre-wrap}
+.sw{flex:1;display:grid;grid-template-columns:320px 1fr;min-height:0}
+.sl{border-right:1px solid var(--line);padding:14px;overflow:auto;background:#fff}
+.sr{display:flex;flex-direction:column;padding:14px 18px;min-height:0}
+.pb{font-size:11px;background:#eef2ea;color:var(--s3);border-radius:99px;padding:1px 8px}
+.dot{width:8px;height:8px;border-radius:50%;background:#b3402f;display:inline-block}
+.dl.on{border-color:var(--s2);background:#eef2ea}
+.mb{display:none}
+.dr{z-index:55}
+@media(max-width:720px){.sw{grid-template-columns:1fr}.sw.th .sl{display:none}.sw:not(.th) .sr{display:none}.mb{display:inline-block}.sx{display:none}}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+@keyframes ul{from{transform:scaleX(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.96)}}
+@keyframes sl{from{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bn"><div class="bb">JD</div><div><div class="sm">JASMIN DIOR</div><div class="bs" data-t="sub"></div></div></div>
+  <div class="hr">
+    <div class="lang"><button data-a="lang" data-v="ru">РУС</button><button data-a="lang" data-v="kk">ҚАР</button></div>
+    <button class="bm" data-a="menu" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <section class="hc">
+    <div class="hp"><span class="dl2"></span><span data-t="hrs"></span></div>
+    <h1 class="logo">JA<span class="u">S</span>MIN DIOR</h1>
+    <div class="tag" data-t="sub"></div>
+    <p class="ha" data-t="addr"></p>
+    <div class="hl">
+      <a href="https://yandex.uz/maps/?text=Кунград%20улица%20Беруни%2059" target="_blank" rel="noopener">Яндекс Карты</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Кунград%20улица%20Беруни%2059" target="_blank" rel="noopener">Google Maps</a>
+      <a class="o" href="https://www.instagram.com/jasmin.dior.kungrad/" target="_blank" rel="noopener">Instagram (@jasmin.dior.kungrad)</a>
+    </div>
+  </section>
+  <section id="promo" class="rv" hidden><h2 data-t="promo"></h2><div id="pl"></div></section>
+  <div class="sh"><h2 data-t="depts"></h2><span data-t="dn"></span></div><section class="grid" id="dg"></section>
+  <section><h2 data-t="why"></h2><div class="why">
+    <div class="rv"><b data-t="w1"></b><span data-t="w1x"></span></div>
+    <div class="rv" style="--d:.1s"><b data-t="w2"></b><span data-t="w2x"></span></div>
+    <div class="rv" style="--d:.2s"><b data-t="w3"></b><span data-t="w3x"></span></div>
+  </div></section>
+  
+</main>
+
+<footer><span>© 2026 JASMIN DIOR</span></footer>
+
+<button class="fab" data-a="chat" aria-label="Chat"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span class="bd" id="bd" hidden></span></button>
+
+<div class="pg" id="cw" hidden>
+  <div class="pgh"><button class="g" data-a="cclose" data-t="site"></button><b data-t="ct"></b><span class="sx" id="cst"></span></div>
+  <div class="pgb">
+    <div class="phs" id="cph"></div>
+    <div class="ms big" id="cm"></div>
+    <div class="sb big"><textarea id="ci" data-tp="ph" rows="3"></textarea><button class="btn" data-a="csend" data-t="send"></button></div>
+  </div>
+</div>
+<div class="pg" id="spg" hidden>
+  <div class="pgh"><button class="g" data-a="sclose" data-t="site"></button><b data-t="tmsg"></b><span class="sx" id="sst"></span><button class="g" data-a="smenu" data-t="tpromo"></button></div>
+  <div class="sw" id="sw"><aside class="sl"><div class="phs" id="sf"></div><div id="dl"></div></aside><section class="sr" id="sr"></section></div>
+</div>
+<div class="ov" id="ov" hidden><div class="md" id="md" role="dialog" aria-modal="true"></div></div>
+<aside class="dr" id="dr" hidden></aside>
+
+<script>
+const DB='https://eclass-4c481-default-rtdb.firebaseio.com';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};
+const jget=(k,d)=>{try{return JSON.parse(ls(k))||d}catch(e){return d}};const jset=(k,v)=>ls(k,JSON.stringify(v));
+let NET=true,NETS=200;
+async function dbx(p,m,b){try{const r=await fetch(DB+'/'+p+'.json',{method:m||'GET',body:b===undefined?undefined:JSON.stringify(b)});NET=r.ok;NETS=r.status;let d=null;if(r.ok){try{d=await r.json()}catch(e){}}return {ok:r.ok,d,s:r.status}}catch(e){NET=false;NETS=0;return {ok:false,d:null,s:0}}}
+async function db(p,m,b){return (await dbx(p,m,b)).d}
+const netTxt=()=>NET?t('on'):(NETS===401||NETS===403?t('rules'):t('off'));
+const newId=()=>'m'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+
+const T={
+ru:{sub:'ЛЕКАРСТВА',ph1:'Аптека №1',ph2:'Аптека №2',pick:'Куда отправить обращение:',pend:'отправляется…',on:'● на связи',off:'● нет связи — сообщения сохранены на устройстве и отправятся позже',rules:'● база не принимает запись: проверьте правила (Rules) в Firebase',all:'Все',site:'← На сайт',sel:'Выберите диалог слева',open:'Открыть →',dn:'Нажмите на отдел для подробностей',why:'Почему JASMIN DIOR',cont:'Контакты',w1:'Работаем до полуночи',w1x:'Ежедневно с 08:00 до 00:00, без выходных.',w2:'Консультация в чате',w2x:'Задайте вопрос сотруднику, не выходя из дома.',w3:'Рядом с больницей',w3x:'Ул. Беруни, 59. Ориентир: Городская больница.',pnote:'Достаточно имени — номер телефона не нужен.',ad:'Адрес',addr:'г. Кунград, ул. Беруни, дом 59. Ориентир: Городская больница',hl:'Режим работы',hrs:'Ежедневно с 08:00 до 00:00 (до 12 ночи)',depts:'Отделы аптеки',promo:'Акции',ct:'Связаться с сотрудниками',send:'Отправить',ph:'Введите сообщение',empty:'Напишите вопрос — сотрудник ответит здесь.',wr:'Написать сотрудникам',note:'Наличие и цены уточняйте у сотрудников.',tp:'Регистрация / Профиль',ts:'Сотрудники',name:'Имя',phone:'Телефон',save:'Сохранить',saved:'Сохранено',login:'Логин',pass:'Пароль',enter:'Войти',exit:'Выйти',tmsg:'Сообщения',tpromo:'Акции',add:'Добавить акцию',tr:'Название (русский)',xr:'Описание (русский)',tk:'Название (каракалпакский)',xk:'Описание (каракалпакский)',del:'Удалить',nodlg:'Пока нет диалогов',back:'← Назад',bad:'Неверный логин или пароль',anon:'Клиент',nop:'Акций пока нет',need:'Заполните название хотя бы на одном языке',st:'Сотрудник'},
+kk:{sub:'ДӘРИЛЕР',ph1:'1-дәрихана',ph2:'2-дәрихана',pick:'Мүрәжаат жиберилетуғын дәрихана:',pend:'жиберилмекте…',on:'● байланыста',off:'● байланыс жоқ — хабарлар аппаратта сақланды, кейинирек жибериледи',rules:'● база жазыўды қабыл етпейди: Firebase қағыйдаларын (Rules) тексериң',all:'Барлығы',site:'← Сайтқа',sel:'Сол жақтан диалогты таңлаң',open:'Ашыў →',dn:'Толығырақ көриў ушын бөлимди басың',why:'Неге JASMIN DIOR',cont:'Байланыс',w1:'Түн ортасына шекем ислеймиз',w1x:'Күн сайын 08:00 ден 00:00 ге шекем, дем алыссыз.',w2:'Чатта кеңес',w2x:'Хызметкерге сораўыңызды үйден шықпай-ақ жазың.',w3:'Қолайлы орында',w3x:'Беруний көшеси, 59-жай. Ориентир: Городская больница.',pnote:'Тек атыңыз жеткиликли — телефон номери керек емес.',ad:'Мәнзил',addr:'Қоңырат қаласы, Беруний көшеси, 59-жай. Ориентир: Городская больница',hl:'Жумыс тәртиби',hrs:'Күн сайын 08:00 ден 00:00 ге шекем (түн ортасына дейин)',depts:'Дәрихана бөлимлери',promo:'Акциялар',ct:'Хызметкерлер менен байланысыў',send:'Жибериў',ph:'Хабар жазың',empty:'Сораўыңызды жазың — хызметкер усы жерде жуўап береди.',wr:'Хызметкерлерге жазыў',note:'Бар-жоғын ҳәм баҳасын хызметкерлерден сораң.',tp:'Дизимнен өтиў / Профиль',ts:'Хызметкерлер',name:'Атыңыз',phone:'Телефон',save:'Сақлаў',saved:'Сақланды',login:'Логин',pass:'Қупия сөз',enter:'Кириў',exit:'Шығыў',tmsg:'Хабарлар',tpromo:'Акциялар',add:'Акция қосыў',tr:'Атамасы (орысша)',xr:'Сүпетлемеси (орысша)',tk:'Атамасы (қарақалпақша)',xk:'Сүпетлемеси (қарақалпақша)',del:'Өшириў',nodlg:'Ҳәзирше диалог жоқ',back:'← Артқа',bad:'Логин яки қупия сөз қәте',anon:'Клиент',nop:'Ҳәзирше акция жоқ',need:'Кеминде бир тилде атамасын жазың',st:'Хызметкер'}};
+T.kk.depts='Дәрихана бөлимлери';
+const ic={
+p:'<svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-45 12 12)"/><path d="M9 9l6 6"/></svg>',
+l:'<svg viewBox="0 0 24 24"><path d="M5 19C5 11 10 5 20 5c0 10-6 15-14 15"/><path d="M5 19l8-8"/></svg>',
+d:'<svg viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></svg>',
+h:'<svg viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2 4.500 4.500 0 0 1 8 2c0 6-8 11-8 11z"/></svg>'};
+ic.m='<svg viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg>';
+ic.c='<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 7v10M7 12h10"/></svg>';
+const D=[
+{i:ic.p,ru:['Лекарственные препараты','Жаропонижающие, обезболивающие и другие препараты. Сотрудник поможет подобрать аналог.',['Жаропонижающие и обезболивающие','Средства от аллергии','Для желудка и пищеварения','Для сердца и давления','От простуды и кашля']],
+ kk:['Дәрилик препаратлар','Қызыўды түсириўши, аўырсыныўды басыўшы ҳәм басқа дәрилер. Хызметкер аналогын табыўға жәрдем береди.',['Қызыўды түсириўши ҳәм аўырсыныўды басыўшы','Аллергияға қарсы','Асқазан ҳәм ас сиңиў ушын','Жүрек ҳәм қан басымы ушын','Суық тийиўге ҳәм жөтелге қарсы']]},
+{i:ic.l,ru:['Витамины и БАДы','Витаминные комплексы и добавки для ежедневной поддержки организма.',['Витаминные комплексы','Для иммунитета','Кальций и магний','Омега-3','Железо и фолиевая кислота']],
+ kk:['Витаминлер ҳәм БАҚ','Организмди күнлик қоллап-қуўатлаў ушын витамин комплекслери ҳәм қосымшалар.',['Витамин комплекслери','Иммунитет ушын','Кальций ҳәм магний','Омега-3','Темир ҳәм фолий кислотасы']]},
+{i:ic.d,ru:['Уход и гигиена','Средства для ухода за кожей, волосами, полостью рта и личной гигиены.',['Уход за кожей','Уход за волосами','Гигиена полости рта','Антисептики','Средства личной гигиены']],
+ kk:['Күтим ҳәм гигиена','Тери, шаш, ауыз қуўысы күтими ҳәм жеке гигиена қураллары.',['Тери күтими','Шаш күтими','Ауыз қуўысы гигиенасы','Антисептиклер','Жеке гигиена қураллары']]},
+{i:ic.h,ru:['Мать и ребёнок','Всё необходимое для мам и детей с первых дней.',['Витамины для детей','Уход и купание малыша','Для кормящих мам','Подгузники и салфетки','Детские термометры']],
+ kk:['Ана ҳәм бала','Аналар ҳәм балалар ушын биринши күнлерден керекли нәрселер.',['Балалар ушын витаминлер','Баланы жуўындырыў ҳәм күтим','Емизиўши аналар ушын','Подгузниклер ҳәм салфеткалар','Балалар термометрлери']]},
+{i:ic.m,ru:['Медицинские приборы','Приборы для измерения давления, температуры и уровня сахара.',['Тонометры','Термометры','Глюкометры и тест-полоски','Ингаляторы (небулайзеры)','Пульсоксиметры']],
+ kk:['Медицина приборлары','Қан басымын, температураны ҳәм қанттың муғдарын өлшеў приборлары.',['Тонометрлер','Термометрлер','Глюкометрлер ҳәм тест-жолақлар','Ингаляторлар (небулайзерлер)','Пульсоксиметрлер']]},
+{i:ic.c,ru:['Первая помощь','Перевязочные материалы и средства для обработки ран.',['Бинты и вата','Пластыри','Антисептики для ран','Перчатки и маски','Аптечки']],
+ kk:['Тезжәрдем','Жараны қайта ислеў ушын байлаў материаллары ҳәм қураллар.',['Бинтлер ҳәм мақта','Пластырьлар','Жара антисептиклери','Қолғаплар ҳәм маскалар','Аптечкалар']]}];
+D[0].kk[1]='Қызыўды түсириўши, аўырсыныўды басыўшы ҳәм басқа дәрилер. Хызметкер аналогын табыўға жәрдем береди.';
+const ST={'сотрудник 1':'сотрудник 123','сотрудник 2':'сотрудник 1234','сотрудник 3':'сотрудник 12345','сотрудник 4':'сотрудник 123456'};
+
+const S={lang:ls('jd_l')||'ru',uid:ls('jd_uid'),tab:'p',stab:'m',cur:null,all:{},promos:{},polledS:null,prevC:null,st:ls('jd_st')};
+if(!S.uid){S.uid='c'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);ls('jd_uid',S.uid)}
+S.ph=+ls('jd_ph')===2?2:1;S.sf=0;S.stab='a';S.out=jget('jd_out',[]);S.so=jget('jd_sout',[]);S.th={1:jget('jd_t1',{}),2:jget('jd_t2',{})};S.all={1:{},2:{}};
+const t=k=>T[S.lang][k];
+const prof=()=>({name:ls('jd_name')||'',phone:''});
+const hm=ts=>new Date(ts).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+const arr=o=>Object.values(o||{}).sort((a,b)=>a.t-b.t);
+
+function applyLang(){
+  document.documentElement.lang=S.lang==='ru'?'ru':'kaa';
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+  document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=t(e.dataset.tp));
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.lang));
+  $('#dg').innerHTML=D.map((d,i)=>`<button class="dept rv" style="--d:${i*.07}s" data-a="dept" data-v="${i}"><span class="di">${d.i}</span><b>${esc(d[S.lang][0])}</b><span class="dd">${esc(d[S.lang][1])}</span><span class="do">${t('open')}</span></button>`).join('');
+  renderPromos();renderChat();rv();
+  if(!$('#dr').hidden)renderMenu();
+  if(!$('#ov').hidden&&S.dep!=null)openDept(S.dep);
+}
+function renderPromos(){
+  const l=Object.values(S.promos).sort((a,b)=>b.t-a.t);
+  $('#promo').hidden=!l.length;
+  $('#pl').innerHTML=l.map(p=>{const a=S.lang==='ru'?p.r:p.k,b=S.lang==='ru'?p.k:p.r;const ti=a[0]||b[0],tx=a[1]||b[1];return `<div class="pr"><span class="pt">${t('promo')}</span><b>${esc(ti)}</b><div>${esc(tx)}</div></div>`}).join('');
+}
+async function loadPromos(){const p=await db('promos');S.promos=p||{};for(const k in S.promos){S.promos[k]=Object.assign({r:['',''],k:['','']},S.promos[k]);S.promos[k].id=k}renderPromos();if(S.st&&S.stab==='a')fillPromoList()}
+
+/* department modal */
+function openDept(i){
+  S.dep=i;const d=D[i][S.lang];
+  $('#md').innerHTML=`<button class="x" data-a="mclose" aria-label="×">×</button><h3>${esc(d[0])}</h3><p>${esc(d[1])}</p><ul>${d[2].map(x=>`<li>${esc(x)}</li>`).join('')}</ul><small>${t('note')}</small><button class="btn" data-a="dchat" data-v="${i}">${t('wr')}</button>`;
+  $('#ov').hidden=false;
+}
+function closeDept(){$('#ov').hidden=true;S.dep=null}
+
+/* chat (client) */
+const staffCount=()=>[1,2].reduce((n,p)=>n+Object.values(S.th[p]).filter(m=>m.f==='s').length,0);
+const cache=()=>{jset('jd_t1',S.th[1]);jset('jd_t2',S.th[2])};
+function msgs(ph){const l=Object.entries(S.th[ph]).map(([id,m])=>Object.assign({id},m));S.out.filter(o=>o.ph===ph).forEach(o=>l.push(Object.assign({id:o.id,pend:1},o.m)));return l.sort((a,b)=>a.t-b.t)}
+function renderChat(force){
+  const box=$('#cm');if(!box||$('#cw').hidden)return;
+  $('#cph').innerHTML=`<small>${t('pick')}</small>`+[1,2].map(p=>`<button data-a="cph" data-v="${p}" class="${S.ph===p?'on':''}">${t('ph'+p)}</button>`).join('');
+  $('#cst').textContent=netTxt();
+  const l=msgs(S.ph),end=force||box.scrollHeight-box.scrollTop-box.clientHeight<80;
+  box.innerHTML=l.length?l.map(m=>`<div class="b ${m.f==='c'?'me':''}">${esc(m.x)}<i>${hm(m.t)}${m.pend?' · '+t('pend'):''}</i></div>`).join(''):`<div class="mt">${t('empty')}</div>`;
+  if(end)box.scrollTop=box.scrollHeight;
+}
+function askPerm(){try{if('Notification' in window&&Notification.permission==='default')Notification.requestPermission()}catch(e){}}
+function openChat(pre){
+  $('#cw').hidden=false;document.body.style.overflow='hidden';askPerm();unlockAudio();
+  ls('jd_s',staffCount());badge();renderChat(true);
+  const i=$('#ci');if(pre)i.value=pre;else if(!i.value)i.value=ls('jd_draft')||'';
+  i.focus();
+}
+function closeChat(){$('#cw').hidden=true;if($('#spg').hidden)document.body.style.overflow='';badge()}
+function badge(){const n=$('#cw').hidden?staffCount()-(+ls('jd_s')||0):0;const b=$('#bd');b.hidden=n<=0;b.textContent=n}
+async function csend(){
+  const i=$('#ci'),x=i.value.trim();if(!x)return;
+  const m={f:'c',x,t:Date.now(),n:prof().name||t('anon'),ph:S.ph};
+  i.value='';ls('jd_draft','');
+  S.out.push({id:newId(),ph:S.ph,m});jset('jd_out',S.out);renderChat(true);
+  await flush();
+}
+async function flush(){
+  if(S.fl)return;S.fl=1;
+  for(const o of [...S.out]){
+    const r=await dbx('messages/'+o.ph+'/'+S.uid+'/'+o.id,'PUT',o.m);
+    if(r.ok){S.out=S.out.filter(z=>z.id!==o.id);S.th[o.ph][o.id]=o.m}else break;
+  }
+  S.fl=0;jset('jd_out',S.out);cache();renderChat();
+}
+async function pollC(){
+  await flush();
+  let ok=false;
+  for(const ph of [1,2]){const r=await dbx('messages/'+ph+'/'+S.uid);if(!r.ok)continue;ok=true;if(r.d&&typeof r.d==='object')Object.assign(S.th[ph],r.d)}
+  const sc=staffCount();
+  if(ok){
+    if(S.polledS!==null&&sc>S.polledS){const l=Object.values(S.th[1]).concat(Object.values(S.th[2])).filter(m=>m.f==='s').sort((a,b)=>a.t-b.t).pop();if(l)alertNew(l.x)}
+    S.polledS=sc;cache();
+  }
+  if(!$('#cw').hidden)ls('jd_s',sc);
+  badge();renderChat();
+}
+
+/* sound + push */
+let ac;
+function unlockAudio(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume()}catch(e){}}
+function beep(){try{unlockAudio();[660,880].forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+i*.16;o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.15,s);g.gain.exponentialRampToValueAtTime(.001,s+.3);o.start(s);o.stop(s+.3)})}catch(e){}}
+function alertNew(text){
+  beep();
+  try{if('Notification' in window&&Notification.permission==='granted')new Notification('JASMIN DIOR',{body:text})}catch(e){}
+}
+
+/* menu drawer */
+function renderMenu(){
+  const d=$('#dr');d.hidden=false;
+  d.innerHTML=`<div class="dh"><div class="tabs"><button data-a="tab" data-v="p" class="${S.tab==='p'?'on':''}">${t('tp')}</button><button data-a="tab" data-v="s" class="${S.tab==='s'?'on':''}">${t('ts')}</button></div><button class="x" style="position:static" data-a="mnclose" aria-label="×">×</button></div><div class="db" id="dbody"></div>`;
+  S.tab==='p'?renderProfile():(S.st?renderCab():renderLogin());
+}
+function renderProfile(){
+  const p=prof();
+  $('#dbody').innerHTML=`<label>${t('name')}</label><input id="pn" value="${esc(p.name)}" autocomplete="name"><div class="ok">${t('pnote')}</div><p style="margin-top:14px"><button class="btn" data-a="psave">${t('save')}</button></p><div class="ok" id="po"></div>`;
+}
+async function psave(){
+  const name=$('#pn').value.trim();
+  ls('jd_name',name);
+  await db('profiles/'+S.uid,'PUT',{name,t:Date.now()});
+  $('#po').textContent=t('saved');
+}
+function renderLogin(msg){
+  $('#dbody').innerHTML=`<label>${t('login')}</label><input id="sl" autocomplete="username" autocapitalize="off"><label>${t('pass')}</label><input id="sp" type="password" autocomplete="current-password"><p style="margin-top:14px"><button class="btn" data-a="slogin">${t('enter')}</button></p><div class="err">${msg?t('bad'):''}</div>`;
+}
+function slogin(){
+  let l=$('#sl').value.trim().toLowerCase().replace(/\s+/g,' ');if(/^[1-4]$/.test(l))l='сотрудник '+l;
+  const p=$('#sp').value.trim().toLowerCase().replace(/\s+/g,' ');
+  if(ST[l]&&ST[l]===p){S.st=l;ls('jd_st',l);askPerm();unlockAudio();S.cur=null;S.prevC=null;renderMenu();pollS();openStaffPage()}else renderLogin(1);
+}
+function renderCab(){
+  const n=S.st.replace('сотрудник',t('st'));
+  $('#dbody').innerHTML=`<div class="row"><b>${esc(n)}</b><button class="g" data-a="slogout">${t('exit')}</button></div><div class="tabs" style="margin-bottom:12px"><button data-a="spage">${t('tmsg')}</button><button class="on">${t('tpromo')}</button></div><div id="sc"></div>`;
+  renderPromoAdmin();
+}
+function dialogs(raw){
+  const r=[];
+  [1,2].forEach(ph=>Object.entries(S.all[ph]||{}).forEach(([u,o])=>{
+    const a=Object.entries(o).map(([id,m])=>Object.assign({id},m)).sort((x,y)=>x.t-y.t),l=a[a.length-1],c=a.filter(m=>m.f==='c').pop();
+    if(l)r.push({ph,u,l,a,n:c?c.n:t('anon')});
+  }));
+  return r.filter(d=>raw||!S.sf||d.ph===S.sf).sort((x,y)=>y.l.t-x.l.t);
+}
+function openStaffPage(){$('#spg').hidden=false;$('#dr').hidden=true;document.body.style.overflow='hidden';S.cur=null;askPerm();unlockAudio();renderStaff();pollS()}
+function closeStaffPage(){$('#spg').hidden=true;document.body.style.overflow=''}
+function refreshStaff(){
+  const all=dialogs(1);
+  $('#sf').innerHTML=[0,1,2].map(p=>`<button data-a="sf" data-v="${p}" class="${S.sf===p?'on':''}">${p?t('ph'+p):t('all')} (${all.filter(d=>!p||d.ph===p).length})</button>`).join('');
+  $('#sst').textContent=netTxt();
+  fillDialogs();fillThread();
+}
+function renderStaff(){refreshStaff();buildThread()}
+function fillDialogs(){
+  const el=$('#dl');if(!el)return;const l=dialogs();
+  el.innerHTML=l.length?l.map(d=>`<button class="dl ${S.cur&&S.cur.ph===d.ph&&S.cur.u===d.u?'on':''}" data-a="dlg" data-p="${d.ph}" data-v="${esc(d.u)}"><b>${esc(d.n)}</b> <span class="pb">№${d.ph}</span>${d.l.f==='c'?' <span class="dot"></span>':''}<small>${esc(d.l.x)}</small></button>`).join(''):`<div class="mt">${t('nodlg')}</div>`;
+}
+function buildThread(){
+  const sr=$('#sr');$('#sw').classList.toggle('th',!!S.cur);
+  if(!S.cur){sr.innerHTML=`<div class="mt">${t('sel')}</div>`;return}
+  const d=dialogs(1).find(x=>x.ph===S.cur.ph&&x.u===S.cur.u)||{n:t('anon')};
+  sr.innerHTML=`<div class="row"><button class="g mb" data-a="sback">${t('back')}</button><span><b>${esc(d.n)}</b> <span class="pb">${t('ph'+S.cur.ph)}</span></span></div><div class="ms big" id="tm"></div><div class="sb big"><textarea id="ti" rows="3" placeholder="${esc(t('ph'))}"></textarea><button class="btn" data-a="ssend">${t('send')}</button></div>`;
+  fillThread(true);
+}
+function fillThread(force){
+  const b=$('#tm');if(!b||!S.cur)return;
+  const d=dialogs(1).find(x=>x.ph===S.cur.ph&&x.u===S.cur.u),a=d?d.a:[];
+  const end=force||b.scrollHeight-b.scrollTop-b.clientHeight<80;
+  b.innerHTML=a.map(m=>`<div class="b ${m.f==='s'?'me':''}">${esc(m.x)}<i>${m.f==='s'?esc((m.n||'').replace('сотрудник',t('st')))+' · ':''}${hm(m.t)}${S.so.some(o=>o.id===m.id)?' · '+t('pend'):''}</i></div>`).join('');
+  if(end)b.scrollTop=b.scrollHeight;
+}
+function addLocal(ph,u,id,m){S.all[ph][u]=S.all[ph][u]||{};S.all[ph][u][id]=m}
+async function ssend(){
+  const i=$('#ti'),x=i.value.trim();if(!x||!S.cur)return;
+  const {ph,u}=S.cur,id=newId(),m={f:'s',x,t:Date.now(),n:S.st,ph};
+  i.value='';S.so.push({id,ph,u,m});jset('jd_sout',S.so);addLocal(ph,u,id,m);fillThread(true);fillDialogs();
+  await sflush();refreshStaff();
+}
+async function sflush(){
+  if(S.sfl)return;S.sfl=1;
+  for(const o of [...S.so]){const r=await dbx('messages/'+o.ph+'/'+o.u+'/'+o.id,'PUT',o.m);if(r.ok)S.so=S.so.filter(z=>z.id!==o.id);else break}
+  S.sfl=0;jset('jd_sout',S.so);
+}
+async function pollS(){
+  if(!S.st)return;
+  await sflush();
+  const r=await dbx('messages');
+  if(r.ok){
+    const o=r.d||{};
+    [1,2].forEach(ph=>{const x=o[ph]||{};for(const u in x)if(x[u]&&typeof x[u]==='object')S.all[ph][u]=Object.assign(S.all[ph][u]||{},x[u])});
+    S.so.forEach(q=>addLocal(q.ph,q.u,q.id,q.m));
+    let c=0,last=null;
+    [1,2].forEach(ph=>Object.values(S.all[ph]).forEach(th=>Object.values(th).forEach(m=>{if(m.f==='c'){c++;if(!last||m.t>last.t)last=m}})));
+    if(S.prevC!==null&&c>S.prevC&&last)alertNew('['+t('ph'+(last.ph||1))+'] '+(last.n||'')+': '+last.x);
+    S.prevC=c;
+  }
+  if(!$('#spg').hidden)refreshStaff();
+}
+function renderPromoAdmin(){
+  $('#sc').innerHTML=`<label>${t('tr')}</label><input id="a1"><label>${t('xr')}</label><textarea id="a2"></textarea><label>${t('tk')}</label><input id="a3"><label>${t('xk')}</label><textarea id="a4"></textarea><p style="margin-top:12px"><button class="btn" data-a="padd">${t('add')}</button></p><div class="err" id="ae"></div><h2>${t('promo')}</h2><div id="al"></div>`;
+  fillPromoList();
+}
+function fillPromoList(){
+  const l=Object.values(S.promos).sort((a,b)=>b.t-a.t),el=$('#al');if(!el)return;
+  el.innerHTML=l.length?l.map(p=>`<div class="pr"><b>${esc(p.r[0]||p.k[0])}</b><div>${esc(p.r[1]||p.k[1])}</div><div style="color:var(--s2)">${esc(p.k[0])} ${esc(p.k[1])}</div><p style="margin-top:6px"><button class="g" data-a="pdel" data-v="${esc(p.id)}">${t('del')}</button></p></div>`).join(''):`<div class="mt">${t('nop')}</div>`;
+}
+async function padd(){
+  const v=['#a1','#a2','#a3','#a4'].map(s=>$(s).value.trim());
+  if(!v[0]&&!v[2]){$('#ae').textContent=t('need');return}
+  await db('promos','POST',{r:[v[0],v[1]],k:[v[2],v[3]],t:Date.now()});
+  await loadPromos();renderPromoAdmin();
+}
+
+/* events */
+document.addEventListener('click',async e=>{
+  const el=e.target.closest('[data-a]');
+  if(e.target.id==='ov')return closeDept();
+  if(!el)return;const a=el.dataset.a,v=el.dataset.v;
+  switch(a){
+    case 'lang':S.lang=v;ls('jd_l',v);applyLang();break;
+    case 'dept':openDept(+v);break;
+    case 'mclose':closeDept();break;
+    case 'dchat':closeDept();openChat((S.lang==='ru'?'Здравствуйте! Вопрос по отделу «':'Ассалаўма әлейкум! Бөлим бойынша сораў «')+D[+v][S.lang][0]+'»: ');break;
+    case 'chat':openChat();break;
+    case 'cclose':closeChat();break;
+    case 'csend':csend();break;
+    case 'menu':S.tab=S.tab||'p';renderMenu();break;
+    case 'mnclose':$('#dr').hidden=true;break;
+    case 'tab':S.tab=v;renderMenu();break;
+    case 'psave':psave();break;
+    case 'slogin':slogin();break;
+    case 'slogout':S.st=null;ls('jd_st','');S.cur=null;closeStaffPage();renderMenu();break;
+    case 'spage':openStaffPage();break;case 'sclose':closeStaffPage();break;case 'smenu':S.tab='s';renderMenu();break;case 'sf':S.sf=+v;S.cur=null;renderStaff();break;case 'cph':S.ph=+v;ls('jd_ph',v);renderChat(true);break;
+    case 'dlg':S.cur={ph:+el.dataset.p,u:v};renderStaff();break;
+    case 'sback':S.cur=null;renderStaff();break;
+    case 'ssend':ssend();break;
+    case 'padd':padd();break;
+    case 'pdel':await db('promos/'+v,'DELETE');await loadPromos();fillPromoList();break;
+  }
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeDept();$('#dr').hidden=true;closeChat()}
+  if(e.key==='Enter'){
+    const fine=matchMedia('(pointer:fine)').matches;
+    if(fine&&!e.shiftKey&&(e.target.id==='ci'||e.target.id==='ti')){e.preventDefault();e.target.id==='ci'?csend():ssend()}
+    if(e.target.id==='sp')slogin();
+  }
+});
+document.addEventListener('input',e=>{if(e.target.id==='ci')ls('jd_draft',e.target.value)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.1});
+const rv=()=>document.querySelectorAll('.rv:not(.on)').forEach(e=>io.observe(e));
+S.lang=T[S.lang]?S.lang:'ru';
+S.tab='p';
+applyLang();loadPromos();pollC();if(S.st){S.stab='a';pollS()}
+setInterval(pollC,5000);setInterval(pollS,5000);setInterval(loadPromos,15000);
+</script>
+</body>
+</html>
 
